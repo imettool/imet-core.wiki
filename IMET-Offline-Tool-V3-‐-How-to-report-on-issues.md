@@ -4,7 +4,7 @@ Thank you for testing **IMET V3**! Your feedback helps us fix problems and impro
 
 > **Reminder:** IMET V3 is a test release. Please do not use it for real protected area assessments yet.
 
-If you are comfortable with **GitHub**, please open an **issue** [here](https://github.com/imettool/imet-core/issues). (one per problem, after checking it hasn't already been reported). If you don't have an account, you can [sign up](https://github.com/signup) for free. Otherwise, simply send an email to 📧 **[SUPPORT_EMAIL_ADDRESS]**. Either way, please include the two items described below.
+If you are comfortable with **GitHub**, please open an **issue** [here](https://github.com/imettool/imet-core/issues). (one per problem, after checking it hasn't already been reported). If you don't have an account, you can [sign up](https://github.com/signup) for free. Otherwise, simply send an 📧 email to the _**support email address**_. Either way, please include the two items described below.
 
 ---
 
