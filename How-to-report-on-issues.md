@@ -28,8 +28,9 @@ To get the log file:
 1. Click on the 🪲 bug icon in the lower-left corner of the main window, next to the version number. 
 2. Click on the download link of the most recent log file
 
-<img width="1055" height="450" alt="get-log-1" src="https://github.com/user-attachments/assets/bc290478-3444-4418-9206-4e1d2d537711" />
-<img width="1055" height="450" alt="get-log-2" src="https://github.com/user-attachments/assets/36a7ae28-d74c-4de7-9c6a-b2170baa0a75" />
+<img width="939" height="409" alt="get-log-1" src="https://github.com/user-attachments/assets/11602a03-d92f-4370-ab46-ca12369870bd" />
+<img width="939" height="415" alt="get-log-2" src="https://github.com/user-attachments/assets/69242df2-5bc3-40c7-9597-ab810a480e11" />
+
 
 Then attach the saved file to your GitHub issue or email.
 
