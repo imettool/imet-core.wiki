@@ -1,8 +1,6 @@
 # How to report an issue
 
-Thank you for testing **IMET V3**! Your feedback helps us fix problems and improve the application before its official release. 
-
-> **Reminder:** IMET V3 is a test release. Please do not use it for real protected area assessments yet.
+Thank you for taking the time to let us know about the issue you are experiencing with IMET! Your feedback helps us fix problems and improve the application. 
 
 If you are comfortable with **GitHub**, please open an **issue** [here](https://github.com/imettool/imet-core/issues). (one per problem, after checking it hasn't already been reported). If you don't have an account, you can [sign up](https://github.com/signup) for free. Otherwise, simply send an 📧 email to the _**support email address**_. Either way, please include the two items described below.
 
@@ -42,4 +40,4 @@ Not everything has to be a bug! We also welcome suggestions about questions that
 
 ---
 
-Thank you for your time and your valuable contribution to IMET V3! 🙏
+Thank you for your time and your valuable contribution to IMET! 🙏
